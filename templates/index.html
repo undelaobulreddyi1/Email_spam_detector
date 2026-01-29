@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Spam Detector</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+    <div class="card">
+        <h1>📧 AI Spam Email Detector</h1>
+        <p>Enter your email content below and let AI detect if it is spam.</p>
+
+        <form method="POST">
+            <textarea name="email" placeholder="Paste your email text here..." required>{{email}}</textarea>
+            <button type="submit">🔍 Check Email</button>
+        </form>
+
+        {% if prediction %}
+            <div class="result">
+                {{ prediction }}
+            </div>
+        {% endif %}
+    </div>
+</div>
+
+<footer>
+    <p>Built with ❤️ using Machine Learning & Flask</p>
+</footer>
+
+</body>
+</html>
